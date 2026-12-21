@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Учёт неисправностей</string>
+
+    <string name="login_title">Вход</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="login_to_register">Нет аккаунта? Зарегистрироваться</string>
+
+    <string name="register_title">Регистрация</string>
+    <string name="register_confirm_password">Подтвердите пароль</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="register_to_login">Уже есть аккаунт? Войти</string>
+
+    <string name="main_title">Неисправности</string>
+    <string name="main_equipment">Оборудование</string>
+    <string name="main_logout">Выход</string>
+    <string name="main_add_fault">Добавить неисправность</string>
+    <string name="main_filter_all">Все</string>
+    <string name="main_switch_language">Сменить язык</string>
+
+    <string name="equipment_title">Оборудование</string>
+    <string name="equipment_add">Добавить оборудование</string>
+    <string name="equipment_name">Наименование</string>
+    <string name="equipment_model">Модель</string>
+    <string name="equipment_workshop">Цех</string>
+    <string name="equipment_empty">Оборудование ещё не добавлено</string>
+    <string name="equipment_save">Сохранить</string>
+
+    <string name="fault_description">Описание неисправности</string>
+    <string name="fault_priority">Приоритет</string>
+    <string name="fault_status">Статус</string>
+    <string name="fault_equipment">Оборудование</string>
+    <string name="fault_reported_at">Дата регистрации</string>
+    <string name="fault_reported_by">Зарегистрировал</string>
+    <string name="fault_edit_title">Редактирование неисправности</string>
+    <string name="fault_add_title">Новая неисправность</string>
+    <string name="fault_save">Сохранить</string>
+    <string name="fault_delete">Удалить</string>
+    <string name="fault_detail_title">Неисправность</string>
+    <string name="fault_edit">Редактировать</string>
+    <string name="fault_empty">Неисправностей нет</string>
+    <string name="fault_no_equipment_hint">Сначала добавьте оборудование во вкладке «Оборудование»</string>
+
+    <string name="priority_low">Низкий</string>
+    <string name="priority_medium">Средний</string>
+    <string name="priority_high">Высокий</string>
+
+    <string name="status_new">Новая</string>
+    <string name="status_in_progress">В работе</string>
+    <string name="status_fixed">Устранена</string>
+
+    <string name="error_email_empty">Введите email</string>
+    <string name="error_email_invalid">Некорректный email</string>
+    <string name="error_password_empty">Введите пароль</string>
+    <string name="error_password_short">Пароль должен быть не менее 6 символов</string>
+    <string name="error_password_mismatch">Пароли не совпадают</string>
+    <string name="error_user_exists">Пользователь с таким email уже существует</string>
+    <string name="error_invalid_credentials">Неверный email или пароль</string>
+    <string name="error_fault_description_empty">Введите описание неисправности</string>
+    <string name="error_equipment_empty">Выберите оборудование</string>
+    <string name="error_equipment_name_empty">Введите наименование</string>
+    <string name="error_equipment_model_empty">Введите модель</string>
+    <string name="error_equipment_workshop_empty">Введите цех</string>
+
+    <string name="common_cancel">Отмена</string>
+    <string name="common_back">Назад</string>
+    <string name="common_ok">OK</string>
+
+    <!-- Seed data -->
+    <string name="seed_equipment_1_name">Станок токарный</string>
+    <string name="seed_equipment_1_model">16К20</string>
+    <string name="seed_equipment_1_workshop">Цех №1</string>
+    <string name="seed_equipment_2_name">Компрессор</string>
+    <string name="seed_equipment_2_model">КВ-5</string>
+    <string name="seed_equipment_2_workshop">Цех №2</string>
+    <string name="seed_fault_1_description">Повышенная вибрация при работе</string>
+</resources>

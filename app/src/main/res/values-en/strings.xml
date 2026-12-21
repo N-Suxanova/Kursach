@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Equipment Faults</string>
+
+    <string name="login_title">Login</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="login_to_register">No account? Sign up</string>
+
+    <string name="register_title">Registration</string>
+    <string name="register_confirm_password">Confirm password</string>
+    <string name="register_button">Sign up</string>
+    <string name="register_to_login">Already have an account? Sign in</string>
+
+    <string name="main_title">Faults</string>
+    <string name="main_equipment">Equipment</string>
+    <string name="main_logout">Logout</string>
+    <string name="main_add_fault">Add fault</string>
+    <string name="main_filter_all">All</string>
+    <string name="main_switch_language">Switch language</string>
+
+    <string name="equipment_title">Equipment</string>
+    <string name="equipment_add">Add equipment</string>
+    <string name="equipment_name">Name</string>
+    <string name="equipment_model">Model</string>
+    <string name="equipment_workshop">Workshop</string>
+    <string name="equipment_empty">No equipment added yet</string>
+    <string name="equipment_save">Save</string>
+
+    <string name="fault_description">Fault description</string>
+    <string name="fault_priority">Priority</string>
+    <string name="fault_status">Status</string>
+    <string name="fault_equipment">Equipment</string>
+    <string name="fault_reported_at">Reported at</string>
+    <string name="fault_reported_by">Reported by</string>
+    <string name="fault_edit_title">Edit fault</string>
+    <string name="fault_add_title">New fault</string>
+    <string name="fault_save">Save</string>
+    <string name="fault_delete">Delete</string>
+    <string name="fault_detail_title">Fault</string>
+    <string name="fault_edit">Edit</string>
+    <string name="fault_empty">No faults</string>
+    <string name="fault_no_equipment_hint">Add equipment first in the Equipment tab</string>
+
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+
+    <string name="status_new">New</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_fixed">Fixed</string>
+
+    <string name="error_email_empty">Enter email</string>
+    <string name="error_email_invalid">Invalid email</string>
+    <string name="error_password_empty">Enter password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_user_exists">User with this email already exists</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_fault_description_empty">Enter fault description</string>
+    <string name="error_equipment_empty">Select equipment</string>
+    <string name="error_equipment_name_empty">Enter name</string>
+    <string name="error_equipment_model_empty">Enter model</string>
+    <string name="error_equipment_workshop_empty">Enter workshop</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_back">Back</string>
+    <string name="common_ok">OK</string>
+
+    <string name="seed_equipment_1_name">Lathe</string>
+    <string name="seed_equipment_1_model">16K20</string>
+    <string name="seed_equipment_1_workshop">Workshop 1</string>
+    <string name="seed_equipment_2_name">Compressor</string>
+    <string name="seed_equipment_2_model">KV-5</string>
+    <string name="seed_equipment_2_workshop">Workshop 2</string>
+    <string name="seed_fault_1_description">Excessive vibration during operation</string>
+</resources>
